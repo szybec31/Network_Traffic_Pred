@@ -1,7 +1,8 @@
 /dataset
+/old
+/data/
 .idea/
 myvenv/
-myvenv
-__pycache__
+__pycache__/
 .env
 .ipynb_checkpoints/

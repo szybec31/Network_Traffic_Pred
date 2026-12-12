@@ -6,3 +6,4 @@ jupyterlab
 scikit-learn
 scipy
 tqdm
+statsmodels
